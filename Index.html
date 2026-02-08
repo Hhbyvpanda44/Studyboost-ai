@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudyBoost AI — Notes & Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="brand">StudyBoost <span>AI</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#samples">Samples</a>
+      <a href="#order" class="btn">Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>CBSE-ready Notes, Projects & Practical Files — made fast with AI ✨</h1>
+        <p>
+          Clean formatting. Easy language. Quick delivery.
+          Perfect for Class 9–12 students (Business Studies, Accounts, IP, etc.).
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#order">Place an Order</a>
+          <a class="btn ghost" href="#samples">See Samples</a>
+        </div>
+
+        <div class="trust">
+          <div class="pill">✅ CBSE style</div>
+          <div class="pill">✅ Neat formatting</div>
+          <div class="pill">✅ Quick revisions</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>What you can get</h3>
+        <ul>
+          <li>📄 Chapter summary + key points</li>
+          <li>🧾 CBSE project file (proper format)</li>
+          <li>💻 IP Python practical file</li>
+          <li>📊 PPT + graphs + bibliography</li>
+        </ul>
+        <a class="btn full" href="#order">Order Now</a>
+        <p class="small">Delivery time depends on length (usually 1–3 days).</p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI Notes Pack</h3>
+          <p>Short notes, definitions, diagrams (if needed), and revision questions.</p>
+        </div>
+        <div class="card">
+          <h3>CBSE Projects</h3>
+          <p>Index, acknowledgements, content pages, conclusion, bibliography — clean and complete.</p>
+        </div>
+        <div class="card">
+          <h3>IP Practical File</h3>
+          <p>Programs with proper headings + outputs + simple explanations.</p>
+        </div>
+        <div class="card">
+          <h3>PPT + Report</h3>
+          <p>Presentation + report in one theme, with charts and a professional look.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Pricing (example)</h2>
+      <p class="muted">You can change these prices anytime.</p>
+
+      <div class="grid pricing">
+        <div class="card">
+          <h3>Basic</h3>
+          <div class="price">₹99</div>
+          <ul>
+            <li>Short notes (1 chapter)</li>
+            <li>Clean formatting</li>
+            <li>1 revision</li>
+          </ul>
+        </div>
+
+        <div class="card highlight">
+          <h3>Standard</h3>
+          <div class="price">₹299</div>
+          <ul>
+            <li>Project / Practical (small)</li>
+            <li>CBSE format</li>
+            <li>2 revisions</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Premium</h3>
+          <div class="price">₹599+</div>
+          <ul>
+            <li>Full project / PPT bundle</li>
+            <li>Charts + bibliography</li>
+            <li>Priority delivery</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples" class="section">
+      <h2>Samples</h2>
+      <p class="muted">
+        Add your Google Drive links here (sample PDF / sample PPT).
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Sample Notes</h3>
+          <p>Replace this button with your Drive link.</p>
+          <a class="btn ghost" href="#" onclick="return false;">Open Sample</a>
+        </div>
+        <div class="card">
+          <h3>Sample Project</h3>
+          <p>Replace this button with your Drive link.</p>
+          <a class="btn ghost" href="#" onclick="return false;">Open Sample</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="section">
+      <h2>Place an Order</h2>
+      <p class="muted">
+        This form opens your email app (simple + free). Later we can connect a real form.
+      </p>
+
+      <form class="form"
+        action="mailto:your-email@example.com"
+        method="post"
+        enctype="text/plain">
+        
+        <label>
+          Your name
+          <input name="name" placeholder="Type your name" required />
+        </label>
+
+        <label>
+          Class / Subject
+          <input name="subject" placeholder="e.g., Grade 11 Accounts" required />
+        </label>
+
+        <label>
+          What do you need?
+          <select name="service" required>
+            <option value="">Select</option>
+            <option>Notes Pack</option>
+            <option>CBSE Project</option>
+            <option>IP Practical File</option>
+            <option>PPT + Report</option>
+          </select>
+        </label>
+
+        <label>
+          Details (chapter name, pages, deadline)
+          <textarea name="details" placeholder="Write details here..." rows="6" required></textarea>
+        </label>
+
+        <button class="btn full" type="submit">Send Order</button>
+        <p class="small">
+          Tip: Replace <b>your-email@example.com</b> with your real email in the code.
+        </p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="y"></span> StudyBoost AI • Made for students</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
